@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff7e6">
+  <title>MrankFatano games</title>
+  <meta name="description" content="Pick a game and play in your browser. Start with Fish and Punch, a quiet fishing trip with a rowdy twist.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='5' width='30' height='22' rx='7' fill='%23231b39'/%3E%3Cpath fill='%23fff5df' d='M8 11h3v3h3v3h-3v3H8v-3H5v-3h3z'/%3E%3Ccircle cx='20' cy='18' r='2.5' fill='%23ff6948'/%3E%3Ccircle cx='25' cy='13' r='2.5' fill='%23ffce39'/%3E%3C/svg%3E">
+  <style>
+    :root{--ink:#231b39;--sun:#ffcf3e;--paper:#fff8e8;--line:3px solid var(--ink)}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;min-height:100svh;color:var(--ink);font-family:"Arial Black","Segoe UI",system-ui,sans-serif;
+      background:radial-gradient(#27193916 1px,transparent 1.25px) center / 19px 19px,var(--paper)}
+    main{max-width:76rem;margin:auto;padding:clamp(36px,9vh,112px) 5vw 60px}
+    h1{display:flex;align-items:center;justify-content:center;margin:0;font-size:clamp(1.4rem,6.4vw,4.6rem);font-weight:1000;line-height:1;letter-spacing:-.065em}
+    h1 svg{width:1.34em;flex:none;margin-right:.2em;transform:rotate(-9deg);overflow:visible}
+    h1 span{display:inline-block;transform:rotate(-6deg);font:900 .48em/1.08 "Courier New",monospace;letter-spacing:-.055em;
+      background:var(--sun);margin-left:.47em;padding:.12em .34em .18em;border:.085em solid;border-radius:.19em;box-shadow:0 .1em}
+    h2{display:flex;align-items:center;justify-content:center;gap:1rem;font:bold clamp(.875rem,2.6vw,1rem)/1.2 "Courier New",monospace;
+      letter-spacing:.15em;text-transform:uppercase;margin:clamp(2.4rem,6vh,4rem) auto 1.6rem}
+    h2::before,h2::after{content:"";width:clamp(28px,7vw,74px);border-top:2px solid}
+    .games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr));gap:2.5rem 2rem;justify-items:center}
+    .game{width:min(100%,39rem);display:block;background:#fffefa;overflow:hidden;border:var(--line);border-radius:20px;
+      text-decoration:none;color:inherit;box-shadow:0 7px 0 var(--ink);transition:transform .16s ease,box-shadow .16s ease}
+    .game img{display:block;width:100%;height:auto;image-rendering:pixelated;border-bottom:var(--line)}
+    .caption{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:clamp(1rem,3vw,1.38rem) clamp(.95rem,3vw,1.7rem)}
+    h3{font-size:clamp(1.15rem,4.5vw,1.84rem);line-height:1.1;letter-spacing:-.045em;font-weight:950;margin:0}
+    .play{display:flex;align-items:center;gap:.56em;background:#ff7659;border:var(--line);padding:.64em 1.05em;
+      border-radius:12px;font-size:clamp(.95rem,3vw,1.15rem);line-height:1;font-weight:900;box-shadow:0 3px 0}
+    .play:before{content:"";border-left:.66em solid;border-block:.42em solid transparent}
+    .game:is(:hover,:focus-visible){transform:translateY(-4px);box-shadow:0 11px 0}
+    .game:focus-visible{outline:4px solid #4745d1;outline-offset:10px}
+    .game:is(:hover,:focus-visible) .play{background:var(--sun)}
+    .game:active{transform:translateY(3px);box-shadow:0 4px 0}
+    @media(prefers-reduced-motion:reduce){.game{transition:none}}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>
+      <svg viewBox="0 0 72 54" aria-hidden="true">
+        <path d="M22 11C36 9 39 13 41 6S49 -1 54 0" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round"/>
+        <path d="M6 24Q8 10 20 10H52Q64 10 66 24L70 43Q70 54 59 52L46 42H26L13 52Q2 54 2 43Z" fill="currentColor" stroke="currentColor" stroke-width="3"/>
+        <path d="M6 22Q8 8 20 8H52Q64 8 66 22L70 39Q70 51 59 48L46 38H26L13 48Q2 51 2 39Z" fill="#afa2ff" stroke="currentColor" stroke-width="3.6"/>
+        <path d="M17 15h7v6h6v7h-6v6h-7v-6h-6v-7h6Z" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="2.6"><circle cx="47" cy="28" r="4.8" fill="#ff7355"/><circle cx="57" cy="19" r="4.8" fill="#ffcf3e"/></g>
+      </svg>
+      MrankFatano <span>games</span>
+    </h1>
+    <h2 id="choose">Select a game</h2>
+    <section class="games" aria-labelledby="choose">
+      <!-- Add one link for each new game. Each game lives in its own folder. -->
+      <a class="game" href="./fish-and-punch/index.html" aria-label="Play Fish and Punch">
+        <img src="./fish-and-punch/screenshot.png" width="533" height="300" alt="Fish and Punch title screen with a fisherman casting on a sunset lake">
+        <div class="caption"><h3>Fish and Punch</h3><span class="play">Play</span></div>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
